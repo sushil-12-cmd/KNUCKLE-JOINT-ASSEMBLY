@@ -1,0 +1,82 @@
+# **RECORD FORMAT – DESIGN AND MODELLING OF KNUCKLE JOINT**
+
+**1. Aim**
+
+To design and develop a 3D model of a knuckle joint using CAD software and prepare the model for 3D printing.
+
+**2. Software Required**
+
+- AutoCAD
+- 3D modelling software
+- STL file format
+
+**3. Components Required**
+
+1. Single eye end
+2. Fork end
+3. Knuckle pin
+4. Collar
+5. Locking pin
+
+**4. Design Specifications**
+
+| Component            | Dimension        |
+| -------------------- | ---------------- |
+| Rod diameter         | 20 mm            |
+| Knuckle pin diameter | 20 mm            |
+| Eye thickness        | 12 mm            |
+| Fork thickness       | 8 mm             |
+| Overall length       | 204 mm (approx.) |
+
+**5. Theory**
+
+A knuckle joint is a mechanical joint used to connect two rods subjected to tensile forces. It consists of an eye end, fork end and knuckle pin. The pin connects the two ends and allows limited angular movement between the rods. It is commonly used in mechanical linkages and connecting mechanisms.
+
+**6. Procedure**
+
+1. Open AutoCAD or suitable 3D CAD software.
+2. Create the circular profile for the eye end.
+3. Design the fork end with two parallel lugs.
+4. Create the knuckle pin with the required dimensions.
+5. Design the collar and locking arrangement.
+6. Assemble the eye end and fork end using the pin.
+7. Check the alignment and clearances of all components.
+8. Export the final assembly in STL format.
+9. Prepare the engineering drawing in PDF format.
+
+**7. Flowchart**
+
+Start
+
+Create 3D components
+
+Assemble the knuckle joint
+
+Check dimensions and clearances
+
+Export STL and PDF files
+
+End
+
+**8. Advantages**
+
+1. Simple construction.
+2. Easy assembly and disassembly.
+3. Allows angular movement.
+4. Suitable for tensile loading.
+
+**9. Applications**
+
+1. Connecting rods.
+2. Mechanical linkages.
+3. Valve mechanisms.
+4. Suspension systems.
+5. Agricultural machinery.
+
+**10. Result**
+
+The 3D model of the knuckle joint was designed using CAD modelling concepts and exported into STL format. The engineering drawing was prepared in PDF format.
+
+**11. Conclusion**
+
+Thus, the knuckle joint was designed successfully using CAD software. The model is suitable for 3D printing and mechanical engineering demonstration.
