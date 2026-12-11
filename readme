@@ -1,75 +1,61 @@
-#RECORD FORMAT – DESIGN AND MODELLING OF KNUCKLE JOINT
+# Record Format: Knuckle Joint
 
-## **1. Aim**
+**Name:** Sushil Shiva R **Reg. No:** 212224250017
 
-To design and model the individual parts of a knuckle joint, assemble them in CAD software, and prepare the completed model for 3D printing.
+## Aim
+To model a knuckle joint (eye end, fork end, pin, collar and split pin), assemble it, and prepare its 3D (STL) model and 2D orthographic drawing.
 
-## **2. Equipment and Software Required**
+## Software / Tools Used
+CAD or scripting software used to create the model (name it, for example SolidWorks, AutoCAD, or Python), a PDF viewer, and GitHub for uploading.
 
-- Computer with suitable CAD software (AutoCAD, Fusion 360, SolidWorks, or equivalent)
-- Knuckle-joint reference drawing or the design dimensions listed below
-- Vernier caliper or ruler for checking dimensions (if physical parts are available)
-- 3D modelling and assembly tools in the selected CAD software
-- STL export capability and a 3D printer, if a physical model is required
+## Theory
+A knuckle joint connects two rods whose axes lie in the same plane and that need a small angular movement. It is used in tie rods, valve rod linkages and roof trusses, and it resists tensile loads along the rods.
 
-## **3. Components Required**
+## Working
+1. One rod ends in an **eye**, and the other ends in a **fork** with two plates.
+2. The eye fits into the gap between the fork plates.
+3. A **pin** passes through the fork holes and the eye hole, joining the two rods.
+4. The pin head sits on one side, and a **collar** is fitted on the other.
+5. A **split pin** through the end of the pin holds the collar and stops the pin sliding out.
+6. When the rods are pulled apart, the load passes from one rod to the eye, then to the pin, then to the fork, then to the other rod. The pin is loaded in double shear.
 
-1. Single eye end
-2. Fork end
-3. Knuckle pin
-4. Collar
-5. Locking pin
+## Design Data (d = 20 mm)
 
-## **4. Design Specifications**
+| Part | Dimension |
+|---|---|
+| Rod and pin diameter | d = 20 mm |
+| Eye thickness | 1.25d = 25 mm |
+| Fork plate thickness (each) | 0.75d = 15 mm |
+| Outer diameter of eye/fork end | 2d = 40 mm |
+| Pin head and collar diameter | 1.5d = 30 mm |
+| Pin head and collar thickness | 0.5d = 10 mm |
+| Split pin diameter | 5 mm |
+| Overall length | 230 mm |
 
-| Component            | Dimension        |
-| -------------------- | ---------------- |
-| Rod diameter         | 20 mm            |
-| Knuckle pin diameter | 20 mm            |
-| Eye thickness        | 12 mm             |
-| Fork thickness       | 8 mm              |
-| Overall length       | 204 mm (approx.)  |
+## Parts List
 
-## **5. Theory**
+| Sl. | Part | Qty | Material |
+|---|---|---|---|
+| 1 | Eye end with rod | 1 | Mild steel |
+| 2 | Fork end with rod | 1 | Mild steel |
+| 3 | Pin | 1 | Mild steel |
+| 4 | Collar | 1 | Mild steel |
+| 5 | Split pin | 1 | Mild steel |
 
-A knuckle joint connects two rods subjected primarily to tensile force. It consists of an eye end, a fork end, and a knuckle pin. The pin joins the two ends and permits limited angular movement. A collar and locking pin retain the knuckle pin in position.
+## Procedure
+1. Fix the units as millimetres and take d = 20 mm.
+2. Model the eye end: draw the 40 mm boss with a 20 mm hole, extrude 25 mm, and add the 20 mm rod.
+3. Model the fork end: make two plates of 15 mm thickness with a 25 mm gap, join them with the bridge block, and add the rod.
+4. Model the pin with a 30 mm head, 10 mm thick, on a 20 mm shaft.
+5. Model the collar (30 mm outside diameter, 20 mm bore, 10 mm thick) and the split pin (5 mm diameter).
+6. Assemble the parts by aligning the pin axis with the eye and fork holes.
+7. Export the assembly as an **STL** file.
+8. Prepare the drawing sheet with the front view (sectioned), top view and side view.
+9. Add dimensions, part numbers, the bill of materials and the title block with name and register number.
+10. Save the drawing as a **PDF**.
+11. Upload both files to GitHub (see the earlier GitHub steps).
 
-## **6. Procedure**
+## Result
+The knuckle joint was modelled and assembled, and the STL model and PDF drawing were prepared and uploaded to GitHub.
 
-1. Open the selected CAD software and create a new part or assembly project.
-2. Set the units to millimetres and review the reference drawing and design specifications.
-3. Model the single eye end, including its rod, enlarged end, and pin hole.
-4. Model the fork end with two parallel lugs and align their pin holes with the eye hole.
-5. Model the knuckle pin, collar, and locking pin as separate components.
-6. Create an assembly and position the eye between the two fork lugs.
-7. Insert the knuckle pin through the aligned holes, then add the collar and locking pin to retain it.
-8. Check that the parts are correctly aligned, the pin is retained, and the eye can move through the intended limited angle without interference.
-9. Verify the model dimensions against the reference specifications and correct any errors.
-10. Save the CAD parts and assembly. Export the required parts or assembly as STL files for 3D printing, and prepare an engineering drawing as a PDF if required.
-
-## **7. Flowchart**
-
-Start → Review dimensions → Model components → Assemble components → Check dimensions and movement → Save and export files → End
-
-## **8. Advantages**
-
-1. Simple construction.
-2. Easy assembly and disassembly.
-3. Allows limited angular movement.
-4. Suitable for connecting members under tensile loading.
-
-## **9. Applications**
-
-1. Connecting rods.
-2. Mechanical linkages.
-3. Valve mechanisms.
-4. Suspension systems.
-5. Agricultural machinery.
-
-## **10. Result**
-
-The knuckle-joint components were modelled and assembled in CAD software. The completed model was checked for alignment and movement and prepared for export as an STL file.
-
-## **11. Conclusion**
-
-The knuckle joint was designed and assembled successfully in CAD software. The model is ready for 3D printing and mechanical engineering demonstration.
+I can also put this in a Word file formatted for printing if you want.
