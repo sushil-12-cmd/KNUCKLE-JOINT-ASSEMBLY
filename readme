@@ -42,6 +42,10 @@ A knuckle joint connects two rods whose axes lie in the same plane and that need
 | 4 | Collar | 1 | Mild steel |
 | 5 | Split pin | 1 | Mild steel |
 
+# Diagrams:
+
+
+
 ## Procedure
 1. Fix the units as millimetres and take d = 20 mm.
 2. Model the eye end: draw the 40 mm boss with a 20 mm hole, extrude 25 mm, and add the 20 mm rod.
