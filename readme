@@ -1,16 +1,18 @@
 # **RECORD FORMAT – DESIGN AND MODELLING OF KNUCKLE JOINT**
 
-**1. Aim**
+## **1. Aim**
 
-To design and develop a 3D model of a knuckle joint using CAD software and prepare the model for 3D printing.
+To design and model the individual parts of a knuckle joint, assemble them in CAD software, and prepare the completed model for 3D printing.
 
-**2. Software Required**
+## **2. Equipment and Software Required**
 
-- AutoCAD
-- 3D modelling software
-- STL file format
+- Computer with suitable CAD software (AutoCAD, Fusion 360, SolidWorks, or equivalent)
+- Knuckle-joint reference drawing or the design dimensions listed below
+- Vernier caliper or ruler for checking dimensions (if physical parts are available)
+- 3D modelling and assembly tools in the selected CAD software
+- STL export capability and a 3D printer, if a physical model is required
 
-**3. Components Required**
+## **3. Components Required**
 
 1. Single eye end
 2. Fork end
@@ -18,54 +20,45 @@ To design and develop a 3D model of a knuckle joint using CAD software and prepa
 4. Collar
 5. Locking pin
 
-**4. Design Specifications**
+## **4. Design Specifications**
 
 | Component            | Dimension        |
 | -------------------- | ---------------- |
 | Rod diameter         | 20 mm            |
 | Knuckle pin diameter | 20 mm            |
-| Eye thickness        | 12 mm            |
-| Fork thickness       | 8 mm             |
-| Overall length       | 204 mm (approx.) |
+| Eye thickness        | 12 mm             |
+| Fork thickness       | 8 mm              |
+| Overall length       | 204 mm (approx.)  |
 
-**5. Theory**
+## **5. Theory**
 
-A knuckle joint is a mechanical joint used to connect two rods subjected to tensile forces. It consists of an eye end, fork end and knuckle pin. The pin connects the two ends and allows limited angular movement between the rods. It is commonly used in mechanical linkages and connecting mechanisms.
+A knuckle joint connects two rods subjected primarily to tensile force. It consists of an eye end, a fork end, and a knuckle pin. The pin joins the two ends and permits limited angular movement. A collar and locking pin retain the knuckle pin in position.
 
-**6. Procedure**
+## **6. Procedure**
 
-1. Open AutoCAD or suitable 3D CAD software.
-2. Create the circular profile for the eye end.
-3. Design the fork end with two parallel lugs.
-4. Create the knuckle pin with the required dimensions.
-5. Design the collar and locking arrangement.
-6. Assemble the eye end and fork end using the pin.
-7. Check the alignment and clearances of all components.
-8. Export the final assembly in STL format.
-9. Prepare the engineering drawing in PDF format.
+1. Open the selected CAD software and create a new part or assembly project.
+2. Set the units to millimetres and review the reference drawing and design specifications.
+3. Model the single eye end, including its rod, enlarged end, and pin hole.
+4. Model the fork end with two parallel lugs and align their pin holes with the eye hole.
+5. Model the knuckle pin, collar, and locking pin as separate components.
+6. Create an assembly and position the eye between the two fork lugs.
+7. Insert the knuckle pin through the aligned holes, then add the collar and locking pin to retain it.
+8. Check that the parts are correctly aligned, the pin is retained, and the eye can move through the intended limited angle without interference.
+9. Verify the model dimensions against the reference specifications and correct any errors.
+10. Save the CAD parts and assembly. Export the required parts or assembly as STL files for 3D printing, and prepare an engineering drawing as a PDF if required.
 
-**7. Flowchart**
+## **7. Flowchart**
 
-Start
+Start → Review dimensions → Model components → Assemble components → Check dimensions and movement → Save and export files → End
 
-Create 3D components
-
-Assemble the knuckle joint
-
-Check dimensions and clearances
-
-Export STL and PDF files
-
-End
-
-**8. Advantages**
+## **8. Advantages**
 
 1. Simple construction.
 2. Easy assembly and disassembly.
-3. Allows angular movement.
-4. Suitable for tensile loading.
+3. Allows limited angular movement.
+4. Suitable for connecting members under tensile loading.
 
-**9. Applications**
+## **9. Applications**
 
 1. Connecting rods.
 2. Mechanical linkages.
@@ -73,10 +66,10 @@ End
 4. Suspension systems.
 5. Agricultural machinery.
 
-**10. Result**
+## **10. Result**
 
-The 3D model of the knuckle joint was designed using CAD modelling concepts and exported into STL format. The engineering drawing was prepared in PDF format.
+The knuckle-joint components were modelled and assembled in CAD software. The completed model was checked for alignment and movement and prepared for export as an STL file.
 
-**11. Conclusion**
+## **11. Conclusion**
 
-Thus, the knuckle joint was designed successfully using CAD software. The model is suitable for 3D printing and mechanical engineering demonstration.
+The knuckle joint was designed and assembled successfully in CAD software. The model is ready for 3D printing and mechanical engineering demonstration.
