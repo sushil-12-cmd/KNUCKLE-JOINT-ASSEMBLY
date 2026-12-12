@@ -58,4 +58,6 @@ A knuckle joint connects two rods whose axes lie in the same plane and that need
 
 ## Result
 The knuckle joint was modelled and assembled, and the STL model and PDF drawing were prepared and uploaded to GitHub.
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/29ec3ef4-0821-4cff-a557-0c1e52069141" />
+
 
